@@ -1,0 +1,23 @@
+# Candidate alternatives, tested alongside the README (one URL per line).
+https://github-readme-stats.vercel.app/api?username=gerssivaldosantos&show_icons=true
+https://github-readme-stats.vercel.app/api/top-langs/?username=gerssivaldosantos&layout=compact
+https://github-profile-trophy.vercel.app/?username=gerssivaldosantos
+https://github-readme-streak-stats.herokuapp.com?user=gerssivaldosantos
+https://readme-typing-svg.herokuapp.com?lines=Hello
+https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=gerssivaldosantos
+https://stats.gerssivaldo.dev/api?username=gerssivaldosantos
+https://ghchart.rshah.org/8B5CF6/gerssivaldosantos
+https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white
+https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white
+https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white
+https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black
+https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white
+https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white
+https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white
+https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white
+https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white
+https://img.shields.io/badge/Inngest-000000?style=for-the-badge&logo=inngest&logoColor=white
+https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white
+https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white
+https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black
+https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,go,py,tailwind,postgres,redis,docker,vercel,vitest,bun,githubactions,linux,arch,neovim,vscode&theme=dark
