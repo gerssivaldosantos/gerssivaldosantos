@@ -1,0 +1,1 @@
+# Extra URLs to watch besides the README's own images (one per line, # for comments).

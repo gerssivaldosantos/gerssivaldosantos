@@ -1,0 +1,24 @@
+name: README health check
+
+on:
+  push:
+    paths: ["README.md", ".github/scripts/**", ".github/workflows/readme-health.yml", ".github/readme-health/**"]
+  pull_request:
+  schedule:
+    - cron: "17 9 * * 1" # every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  images:
+    name: Check external images and badges
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every image in README.md
+        env:
+          # The snake SVGs live on the `output` branch, which only exists after the snake workflow ran on main.
+          SKIP_PATTERN: ${{ github.ref == 'refs/heads/main' && '^$' || '/gerssivaldosantos/output/' }}
+        run: .github/scripts/check-readme-images.sh README.md .github/readme-health/extra-urls.txt
