@@ -1,14 +1,1 @@
 # Extra URLs to watch besides the README's own images (one per line, # for comments).
-https://skillicons.dev/icons?i=threejs
-https://skillicons.dev/icons?i=vitest
-https://skillicons.dev/icons?i=pnpm
-https://skillicons.dev/icons?i=sqlite
-https://skillicons.dev/icons?i=mongodb
-https://skillicons.dev/icons?i=graphql
-https://skillicons.dev/icons?i=aws
-https://skillicons.dev/icons?i=nestjs
-https://skillicons.dev/icons?i=neo4j
-https://skillicons.dev/icons?i=arch
-https://skillicons.dev/icons?i=vscode
-https://skillicons.dev/icons?i=githubactions
-https://skillicons.dev/icons?i=zzznotanicon

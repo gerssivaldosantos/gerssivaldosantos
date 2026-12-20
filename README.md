@@ -73,13 +73,13 @@ const gerssivaldo = {
 <td align="center">
 
 **Backend**<br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,graphql,redis&perline=6&theme=dark" alt="Node.js, NestJS, Express, FastAPI, GraphQL, Redis" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,graphql&perline=6&theme=dark" alt="Node.js, NestJS, Express, FastAPI, GraphQL" />
 
 </td>
 <td align="center">
 
 **Data**<br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,mongodb,neo4j,sqlite&perline=6&theme=dark" alt="PostgreSQL, Prisma, Supabase, MongoDB, Neo4j, SQLite" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,prisma,supabase,mongodb,sqlite&perline=6&theme=dark" alt="PostgreSQL, Redis, Prisma, Supabase, MongoDB, SQLite" />
 
 </td>
 </tr>
@@ -116,6 +116,7 @@ const gerssivaldo = {
 <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
 <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
 <img src="https://img.shields.io/badge/Inngest-0A0A0A?style=for-the-badge&logo=inngest&logoColor=white" alt="Inngest" />
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
 <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="Neon" />
 <img src="https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" alt="Clerk" />
 <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white" alt="Better Auth" />
