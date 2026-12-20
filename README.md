@@ -161,12 +161,12 @@ flowchart LR
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gerssivaldosantos&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=8B5CF6&rank_icon=github&include_all_commits=true" />
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=gerssivaldosantos&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=8B5CF6&text_color=24292F&ring_color=8B5CF6&rank_icon=github&include_all_commits=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerssivaldosantos/gerssivaldosantos/output/stats-dark.svg" />
+  <img height="170" alt="GitHub stats" src="https://raw.githubusercontent.com/gerssivaldosantos/gerssivaldosantos/output/stats.svg" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gerssivaldosantos&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8&hide=html,css" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gerssivaldosantos&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&text_color=24292F&langs_count=8&hide=html,css" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerssivaldosantos/gerssivaldosantos/output/top-langs-dark.svg" />
+  <img height="170" alt="Top languages" src="https://raw.githubusercontent.com/gerssivaldosantos/gerssivaldosantos/output/top-langs.svg" />
 </picture>
 
 <br/><br/>
