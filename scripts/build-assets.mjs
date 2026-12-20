@@ -232,7 +232,7 @@ function stack(theme) {
     let x = inner, y = titleH, out = "";
     for (const [label, slug] of items) {
       const ic = slug ? icon(slug) : null;
-      const cw = Math.ceil(textW(label, FS) + (ic ? 62 : 54));
+      const cw = Math.ceil(textW(label, FS) * 1.1 + (ic ? 62 : 54));
       if (x + cw > w - inner) { x = inner; y += chipH + chipGap; }
       const mark = ic
         ? `<g transform="translate(14 11)"><path d="${ic.path}" fill="${iconColor(ic.hex, t, theme)}"/></g>`
