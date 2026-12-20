@@ -28,24 +28,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      # fail_on_error: a rate-limited run fails instead of publishing a "Something went wrong" card,
-      # so the last good cards stay on the output branch.
+      # The stats card reads stargazers across repositories, which the default GITHUB_TOKEN
+      # is not allowed to do. Add a fine-grained PAT (public repositories, read-only) as the
+      # STATS_TOKEN secret for a fresh card; without it, the fallback step below takes over.
       - name: Stats (dark)
+        continue-on-error: true
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
           options: ${{ env.STATS }}&${{ env.DARK }}
           path: dist/stats-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
       - name: Stats (light)
+        continue-on-error: true
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
           options: ${{ env.STATS }}&${{ env.LIGHT }}
           path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
       - name: Top languages (dark)
         uses: readme-tools/github-readme-stats-action@v1
         with:
@@ -53,7 +54,6 @@ jobs:
           options: ${{ env.LANGS }}&${{ env.DARK }}
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
       - name: Top languages (light)
         uses: readme-tools/github-readme-stats-action@v1
         with:
@@ -61,7 +61,23 @@ jobs:
           options: ${{ env.LANGS }}&${{ env.LIGHT }}
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
+
+      - name: Stats fallback (public instance, then the last good card)
+        run: |
+          base="https://raw.githubusercontent.com/${{ github.repository }}/output"
+          for v in "" "-dark"; do
+            f="dist/stats$v.svg"
+            if [ -s "$f" ] && ! grep -q "Something went wrong" "$f"; then continue; fi
+            if [ "$v" = "-dark" ]; then colors="$DARK"; else colors="$LIGHT"; fi
+            if curl -sfL --max-time 30 -o "$f.tmp" "https://github-readme-stats.vercel.app/api?$STATS&$colors" \
+               && grep -q "<svg" "$f.tmp" && ! grep -q "Something went wrong" "$f.tmp"; then
+              mv "$f.tmp" "$f"; echo "::notice::$f taken from the public instance"
+            elif curl -sfL --max-time 30 -o "$f.tmp" "$base/stats$v.svg" && grep -q "<svg" "$f.tmp"; then
+              mv "$f.tmp" "$f"; echo "::warning::$f kept from the last published run"
+            else
+              rm -f "$f" "$f.tmp"; echo "::error::no usable $f"
+            fi
+          done
 
       - name: Contribution snake
         uses: Platane/snk@v3

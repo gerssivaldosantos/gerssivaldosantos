@@ -102,29 +102,108 @@ const gerssivaldo = {
 **AI engineering &amp; LLMOps**
 
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Anthropic_SDK-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic SDK" />
 <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel AI SDK" />
-<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+<img src="https://img.shields.io/badge/Voyage_AI_embeddings-012A4A?style=for-the-badge" alt="Voyage AI embeddings" />
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
 <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge&logo=langfuse&logoColor=white" alt="Langfuse" />
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
+<img src="https://img.shields.io/badge/Postgres_full--text_search-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres full-text search" />
 
-**The glue I reach for**
+**Data, jobs &amp; APIs**
 
 <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
-<img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+<img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+<img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="Neon" />
+<img src="https://img.shields.io/badge/PGlite-0F172A?style=for-the-badge&logo=postgresql&logoColor=white" alt="PGlite" />
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
 <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
 <img src="https://img.shields.io/badge/Inngest-0A0A0A?style=for-the-badge&logo=inngest&logoColor=white" alt="Inngest" />
-<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
-<img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="Neon" />
+<img src="https://img.shields.io/badge/Vercel_Workflow-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Workflow" />
+<img src="https://img.shields.io/badge/Server--Sent_Events-5A29E4?style=for-the-badge" alt="Server-Sent Events" />
+<img src="https://img.shields.io/badge/Webhooks-2088FF?style=for-the-badge&logo=webhooks&logoColor=white" alt="Webhooks" />
+
+**UI**
+
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+<img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" alt="Radix UI" />
+<img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+<img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge" alt="Recharts" />
+<img src="https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide" />
+<img src="https://img.shields.io/badge/Sonner-111111?style=for-the-badge" alt="Sonner" />
+<img src="https://img.shields.io/badge/next--intl_i18n-0070F3?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="next-intl i18n" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+
+**Auth, payments &amp; messaging**
+
 <img src="https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" alt="Clerk" />
 <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white" alt="Better Auth" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-<img src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white" alt="Biome" />
+<img src="https://img.shields.io/badge/Asaas_Pix_and_boleto-0030B9?style=for-the-badge" alt="Asaas Pix and boleto" />
+<img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
+<img src="https://img.shields.io/badge/React_Email-000000?style=for-the-badge&logo=react&logoColor=white" alt="React Email" />
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
+<img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp API" />
+
+**Scraping, files &amp; media**
+
+<img src="https://img.shields.io/badge/Apify-97D700?style=for-the-badge&logo=apify&logoColor=black" alt="Apify" />
+<img src="https://img.shields.io/badge/Mozilla_Readability-FF7139?style=for-the-badge&logo=mozilla&logoColor=white" alt="Mozilla Readability" />
+<img src="https://img.shields.io/badge/linkedom-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="linkedom" />
+<img src="https://img.shields.io/badge/unpdf-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="unpdf" />
+<img src="https://img.shields.io/badge/SheetJS_xlsx-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="SheetJS xlsx" />
+<img src="https://img.shields.io/badge/sharp-99CC00?style=for-the-badge&logo=sharp&logoColor=black" alt="sharp" />
+<img src="https://img.shields.io/badge/html--to--image-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html-to-image" />
+<img src="https://img.shields.io/badge/QR_codes-000000?style=for-the-badge&logo=qrcode&logoColor=white" alt="QR codes" />
+
+**Cloud &amp; observability**
+
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Vercel_Blob-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Blob" />
+<img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
 <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry" />
+<img src="https://img.shields.io/badge/pino_logs-687634?style=for-the-badge" alt="pino logs" />
+<img src="https://img.shields.io/badge/Vercel_Analytics-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Analytics" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+
+**Quality &amp; tooling**
+
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+<img src="https://img.shields.io/badge/fast--check_property_tests-2E3440?style=for-the-badge" alt="fast-check property tests" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+<img src="https://img.shields.io/badge/jsdom-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="jsdom" />
+<img src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white" alt="Biome" />
+<img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+<img src="https://img.shields.io/badge/TypeScript_strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript strict" />
+<img src="https://img.shields.io/badge/tsx-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="tsx" />
+<img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
 
 </div>
+
+<details>
+<summary><b>Full toolbox</b>: every library I've shipped with lately (click to expand)</summary>
+<br/>
+
+| Area | Libraries |
+|---|---|
+| **Framework** | Next.js 16 (App Router, Server Components, Turbopack), React 19, TypeScript strict, Node.js 22 |
+| **AI** | `@anthropic-ai/sdk` (structured output, prompt caching, adaptive thinking), `ai` (Vercel AI SDK 7), `@ai-sdk/anthropic`, `@ai-sdk/google`, `voyage-ai-provider`, `@modelcontextprotocol/server`, `mcp-handler`, `@langfuse/otel`, `@langfuse/vercel-ai-sdk`, `@opentelemetry/sdk-node` |
+| **Data** | `drizzle-orm`, `drizzle-kit`, `pg`, `@neondatabase/serverless`, `@electric-sql/pglite`, pgvector, `tsvector` full-text search, `zod` 4 |
+| **Jobs &amp; workflows** | `inngest`, `@inngest/test`, `workflow` (Vercel Workflow), `p-queue`, `@vercel/functions` |
+| **UI** | `radix-ui`, shadcn/ui, `tailwindcss` 4, `tw-animate-css`, `class-variance-authority`, `clsx`, `tailwind-merge`, `lucide-react`, `sonner`, `recharts`, `three`, `country-flag-icons`, `@tanstack/react-query` |
+| **i18n** | `next-intl`, `@formatjs/icu-messageformat-parser`, `@clerk/localizations` |
+| **Auth &amp; billing** | `@clerk/nextjs`, `better-auth` (magic link), Asaas (Pix, boleto, card) |
+| **Messaging** | `resend`, `@react-email/components`, `@react-email/render`, `twilio` (WhatsApp) |
+| **Scraping &amp; files** | `apify-client`, `@mozilla/readability`, `linkedom`, `unpdf`, `robots-parser`, `undici`, `ipaddr.js` (SSRF guard), `re2js`, `@e965/xlsx`, `sharp`, `html-to-image`, `uqr` |
+| **Cloud** | Vercel, `@vercel/blob`, `@vercel/analytics`, `@aws-sdk/client-s3`, `@aws-sdk/s3-request-presigner` |
+| **Observability** | `@sentry/nextjs`, `pino`, `pino-pretty`, OpenTelemetry, Langfuse |
+| **Testing** | `vitest`, `@vitest/coverage-v8`, `fast-check`, `@playwright/test`, `@clerk/testing`, `jsdom` |
+| **Tooling** | `@biomejs/biome`, `eslint`, `tsx`, `pnpm` 10, GitHub Actions |
+
+</details>
 
 <details>
 <summary><b>How I build AI features</b> (click to expand)</summary>
