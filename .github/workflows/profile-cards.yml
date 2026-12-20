@@ -62,21 +62,27 @@ jobs:
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Stats fallback (public instance, then the last good card)
+      - name: Stats fallback (public instance, then the last good card, then a placeholder)
         run: |
           base="https://raw.githubusercontent.com/${{ github.repository }}/output"
+          usable() { [ -s "$1" ] && grep -q "<svg" "$1" && ! grep -q "Something went wrong" "$1"; }
           for v in "" "-dark"; do
             f="dist/stats$v.svg"
-            if [ -s "$f" ] && ! grep -q "Something went wrong" "$f"; then continue; fi
+            usable "$f" && continue
             if [ "$v" = "-dark" ]; then colors="$DARK"; else colors="$LIGHT"; fi
-            if curl -sfL --max-time 30 -o "$f.tmp" "https://github-readme-stats.vercel.app/api?$STATS&$colors" \
-               && grep -q "<svg" "$f.tmp" && ! grep -q "Something went wrong" "$f.tmp"; then
-              mv "$f.tmp" "$f"; echo "::notice::$f taken from the public instance"
-            elif curl -sfL --max-time 30 -o "$f.tmp" "$base/stats$v.svg" && grep -q "<svg" "$f.tmp"; then
-              mv "$f.tmp" "$f"; echo "::warning::$f kept from the last published run"
-            else
-              rm -f "$f" "$f.tmp"; echo "::error::no usable $f"
+            for attempt in 1 2 3; do
+              curl -sfL --max-time 30 -o "$f.tmp" "https://github-readme-stats.vercel.app/api?$STATS&$colors" || true
+              if usable "$f.tmp"; then mv "$f.tmp" "$f"; echo "::notice::$f taken from the public instance"; break; fi
+              sleep $((attempt * 20))
+            done
+            usable "$f" && continue
+            if curl -sfL --max-time 30 -o "$f.tmp" "$base/stats$v.svg" && usable "$f.tmp"; then
+              mv "$f.tmp" "$f"; echo "::warning::$f kept from the last published run"; continue
             fi
+            # First run with no card anywhere: publish a neutral placeholder so the other cards still go out.
+            if [ "$v" = "-dark" ]; then bg="#0D1117"; fg="#A78BFA"; else bg="#FFFFFF"; fg="#6D28D9"; fi
+            printf '<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195"><rect width="467" height="195" rx="6" fill="%s"/><text x="233" y="104" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif" font-size="16" fill="%s">GitHub stats refresh on the next run</text></svg>' "$bg" "$fg" > "$f"
+            rm -f "$f.tmp"; echo "::warning::$f is a placeholder until the next run"
           done
 
       - name: Contribution snake
