@@ -13,8 +13,11 @@ ERROR_PATTERNS='DEPLOYMENT_PAUSED|DEPLOYMENT_NOT_FOUND|Something went wrong|rate
 mapfile -t urls < <(
   {
     grep -oE '(src|srcset)="https?://[^"]+"' "$README" | sed -E 's/^(src|srcset)="//; s/"$//'
+    grep -oE '!\[[^]]*\]\(https?://[^)]+\)' "$README" | sed -E 's/^!\[[^]]*\]\(//; s/\)$//'
     [ -n "$EXTRA" ] && [ -f "$EXTRA" ] && grep -vE '^\s*(#|$)' "$EXTRA"
-  } | sed 's/&amp;/\&/g' | sort -u
+  } | sed 's/&amp;/\&/g' | sort -u |
+    # Files this repo's own workflows publish (snake) only exist once they ran on main.
+    grep -vE "${SKIP_PATTERN:-^$}"
 )
 
 fail=0
