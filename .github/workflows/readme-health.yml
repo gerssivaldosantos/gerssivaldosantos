@@ -19,6 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check every image in README.md
         env:
-          # The snake SVGs live on the `output` branch, which only exists after the snake workflow ran on main.
-          SKIP_PATTERN: ${{ github.ref == 'refs/heads/main' && '^$' || '/gerssivaldosantos/output/' }}
+          # Cards on the `output` branch are built by profile-cards.yml, which runs at the same time on a
+          # push; they are checked on the weekly and manual runs instead.
+          SKIP_PATTERN: ${{ (github.event_name == 'push' || github.event_name == 'pull_request') && '/gerssivaldosantos/output/' || '^$' }}
         run: .github/scripts/check-readme-images.sh README.md .github/readme-health/extra-urls.txt
