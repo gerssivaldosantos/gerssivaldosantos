@@ -1,0 +1,11 @@
+{
+  "name": "profile-assets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-assets.mjs"
+  },
+  "devDependencies": {
+    "simple-icons": "^16.41.0"
+  }
+}
